@@ -134,7 +134,12 @@ class _HomeScreenState extends State<HomeScreen> {
   Widget buildHeader() {
     return Row(
       children: [
-        SvgPicture.asset('${imageFolder}icon_logo.svg', width: 28, height: 21),
+        Image.asset(
+          '${imageFolder}concept_quiz_logo.png',
+          width: 28,
+          height: 21,
+          fit: BoxFit.contain,
+        ),
         const SizedBox(width: 9),
         const Expanded(
           child: Column(
