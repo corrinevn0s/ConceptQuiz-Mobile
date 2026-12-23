@@ -1,6 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 
+import 'features/auth/login_screen.dart';
+
 void main() {
   runApp(const ConceptQuizApp());
 }
@@ -46,6 +48,13 @@ class _HomeScreenState extends State<HomeScreen> {
   }
 
   void selectTab(int index) {
+    if (index == 4) {
+      Navigator.of(context).push<void>(
+        MaterialPageRoute(builder: (_) => const LoginScreen()),
+      );
+      return;
+    }
+
     setState(() {
       selectedTab = index;
       showEmptyScreen = index != 0;
